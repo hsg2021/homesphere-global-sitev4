@@ -1,0 +1,1 @@
+console.log('Homesphere Global website loaded successfully');
